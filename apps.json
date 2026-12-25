@@ -10,6 +10,17 @@
       "size": 41144,
       "icon": "https:\/\/raw.githubusercontent.com\/posirulislam939\/op-store-files\/main\/icons\/com.opsmm.hishab.png?v=1798226249",
       "date": 1798226379
+    },
+    {
+      "id": "com.opsmm.autoreply",
+      "name": "Op Auto Reply",
+      "desc": "আপনি অফলাইনে থাকলে Messenger, WhatsApp, imo-তে নিজের সাজানো নিয়মে নিজে নিজে উত্তর দেয়। AI ছাড়া, খরচ ছাড়া।",
+      "version": "4.1",
+      "code": 11,
+      "apk": "https:\/\/github.com\/posirulislam939\/op-store-files\/releases\/download\/app-com-opsmm-autoreply-1798226740\/com.opsmm.autoreply.apk",
+      "size": 52364,
+      "icon": "https:\/\/raw.githubusercontent.com\/posirulislam939\/op-store-files\/main\/icons\/com.opsmm.autoreply.png?v=1798226745",
+      "date": 1798226746
     }
   ]
 }
