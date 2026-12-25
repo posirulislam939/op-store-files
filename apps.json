@@ -21,6 +21,17 @@
       "size": 52364,
       "icon": "https:\/\/raw.githubusercontent.com\/posirulislam939\/op-store-files\/main\/icons\/com.opsmm.autoreply.png?v=1798226745",
       "date": 1798226746
+    },
+    {
+      "id": "com.opsmm.noor",
+      "name": "Op Noor",
+      "desc": "বাংলাদেশের নামাজের সময়, ওয়াক্তের অ্যালার্ম, সেহরি-ইফতার, হাদিস, সুন্নাহ ও দোয়া এক অ্যাপে।",
+      "version": "1.1",
+      "code": 2,
+      "apk": "https:\/\/github.com\/posirulislam939\/op-store-files\/releases\/download\/app-com-opsmm-noor-1798226818\/com.opsmm.noor.apk",
+      "size": 110260,
+      "icon": "https:\/\/raw.githubusercontent.com\/posirulislam939\/op-store-files\/main\/icons\/com.opsmm.noor.png?v=1798226823",
+      "date": 1798226824
     }
   ]
 }
