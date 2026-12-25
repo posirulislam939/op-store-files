@@ -32,6 +32,17 @@
       "size": 110260,
       "icon": "https:\/\/raw.githubusercontent.com\/posirulislam939\/op-store-files\/main\/icons\/com.opsmm.noor.png?v=1798226823",
       "date": 1798226933
+    },
+    {
+      "id": "com.opsmm.abedon",
+      "name": "Op Abedon",
+      "desc": "খুব ভালো",
+      "version": "1.0",
+      "code": 1,
+      "apk": "https:\/\/github.com\/posirulislam939\/op-store-files\/releases\/download\/app-com-opsmm-abedon-1798227571\/com.opsmm.abedon.apk",
+      "size": 20460,
+      "icon": "https:\/\/raw.githubusercontent.com\/posirulislam939\/op-store-files\/main\/icons\/com.opsmm.abedon.png?v=1798227576",
+      "date": 1798227577
     }
   ]
 }
