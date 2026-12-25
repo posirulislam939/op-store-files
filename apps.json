@@ -1,0 +1,15 @@
+{
+  "apps": [
+    {
+      "id": "com.opsmm.hishab",
+      "name": "Op Hishab",
+      "desc": "আপনার কি একটা দোকান আছে",
+      "version": "9.0",
+      "code": 8,
+      "apk": "https:\/\/github.com\/posirulislam939\/op-store-files\/releases\/download\/app-com-opsmm-hishab-1798226098\/com.opsmm.hishab.apk",
+      "size": 41144,
+      "icon": "",
+      "date": 1798226101
+    }
+  ]
+}
